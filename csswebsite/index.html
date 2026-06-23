@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alex Rivers | Creative Developer & UI/UX Architect Portfolio showcasing modern responsive design, advanced CSS3 Grid/Flexbox layouts, and interactive web experiences.">
+  <title>Alex Rivers | Creative Developer & UI/UX Architect</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Ambient Glow Effects -->
+  <div class="ambient-glow glow-top-right"></div>
+  <div class="ambient-glow glow-bottom-left"></div>
+  <!-- Header / Navigation -->
+  <header id="header">
+    <div class="container">
+      <a href="#" class="logo" aria-label="Alex Rivers Home">
+        Alex.Rivers<span></span>
+      </a>
+      <!-- Navigation Links -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-item active">Home</a></li>
+          <li><a href="#about" class="nav-item">About</a></li>
+          <li><a href="#skills" class="nav-item">Skills</a></li>
+          <li><a href="#projects" class="nav-item">Projects</a></li>
+          <li><a href="#experience" class="nav-item">Experience</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- Action Items -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Switch -->
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <a href="#contact" class="btn btn-secondary" style="display: none;">Let's Talk</a>
+        <!-- Hamburger Button for Mobile -->
+        <button id="menu-btn" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="subtitle" aria-hidden="true">Available for Freelance & Contract</div>
+          <h1>Crafting Premium <br><span class="gradient-text">Digital Experiences</span></h1>
+          <p>I'm a Creative Developer and UI/UX Architect. I combine modern layout engineering with stunning aesthetics to build websites that are fast, accessible, and breathtakingly beautiful.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              View Work
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-wrapper">
+            <div class="hero-visual-avatar" aria-label="Alex Rivers Portrait Placeholder">AR</div>
+          </div>
+          <!-- Decorative Floating Elements -->
+          <div class="hero-shape hero-shape-1" aria-hidden="true">
+            <div class="hero-shape-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+            </div>
+            <div>
+              <p style="font-size: 0.75rem; font-weight: 700; margin-bottom: 2px;">CSS Grid Master</p>
+              <p style="font-size: 0.65rem; color: var(--text-secondary);">Complex Layouts</p>
+            </div>
+          </div>
+          <div class="hero-shape hero-shape-2" aria-hidden="true">
+            <div class="hero-shape-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="10 8 16 12 10 16 10 8"></polygon></svg>
+            </div>
+            <div>
+              <p style="font-size: 0.75rem; font-weight: 700; margin-bottom: 2px;">Micro-Animations</p>
+              <p style="font-size: 0.65rem; color: var(--text-secondary);">Interactive Elements</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-title">
+          <h2>About Me</h2>
+          <p>Blending pixel-perfect code with visual design principles.</p>
+        </div>
+        <div class="about-grid">
+          <!-- Bio Narrative -->
+          <div class="about-info-card">
+            <div class="about-bio">
+              <h3>Who is Alex Rivers?</h3>
+              <p>I am a developer who refuses to choose between technical precision and beautiful design. Over the past 5+ years, I have worked with creative agencies, startups, and enterprises to convert complex design ideas into fully responsive and highly accessible web products.</p>
+              <p>My core philosophy is that web layouts should feel natural, responsive, and tactile. By combining advanced modern layout methodologies with dynamic details, we create spaces that feel great to interact with.</p>
+            </div>
+            <div class="about-details-grid">
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="detail-text">
+                  <strong>Location</strong>
+                  <span>San Francisco, CA (Remote)</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
+                <div class="detail-text">
+                  <strong>Email</strong>
+                  <span>hello@alexrivers.dev</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                </div>
+                <div class="detail-text">
+                  <strong>Availability</strong>
+                  <span>Accepting Projects</span>
+                </div>
+              </div>
+              <div class="detail-item">
+                <div class="detail-icon">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"></path><path d="m6 8-4 4 4 4"></path><path d="m14.5 4-5 16"></path></svg>
+                </div>
+                <div class="detail-text">
+                  <strong>Core Stack</strong>
+                  <span>Vanilla JS, HTML5, Advanced CSS3</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Stats Grid -->
+          <div class="about-stats">
+            <div class="stat-card">
+              <div class="stat-number">5+</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">50+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">15+</div>
+              <div class="stat-label">Tech Tools Mastered</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">99%</div>
+              <div class="stat-label">Client Satisfaction</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-title">
+          <h2>Skills & Expertise</h2>
+          <p>A breakdown of my technical specialties and performance thresholds.</p>
+        </div>
+        <div class="skills-grid">
+          <!-- Category 1: Frontend & Layout Architecture -->
+          <article class="skills-category">
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+              Frontend Layout Engineering
+            </h3>
+            <div class="skills-list">
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">CSS Grid (2D Grid Systems)</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 95%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">Flexbox (1D Alignment)</span>
+                  <span class="skill-percentage">98%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 98%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">Mobile-First Media Queries</span>
+                  <span class="skill-percentage">92%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 92%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">Custom CSS Variables & Theme Engines</span>
+                  <span class="skill-percentage">90%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 90%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+          <!-- Category 2: Logic & Tools -->
+          <article class="skills-category">
+            <h3>
+              <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+              Logic & Visual Architecture
+            </h3>
+            <div class="skills-list">
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">JavaScript (ES6+ & DOM API)</span>
+                  <span class="skill-percentage">88%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 88%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">UI/UX Prototyping (Figma)</span>
+                  <span class="skill-percentage">85%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 85%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">Semantic & Accessible HTML5 (ARIA)</span>
+                  <span class="skill-percentage">95%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 95%;"></div>
+                </div>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-info">
+                  <span class="skill-name">SVG Rendering & CSS Keyframes</span>
+                  <span class="skill-percentage">87%</span>
+                </div>
+                <div class="progress-track">
+                  <div class="progress-fill" style="width: 87%;"></div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-title">
+          <h2>Featured Work</h2>
+          <p>Explore a curation of projects designed with layouts built for performance.</p>
+        </div>
+        <!-- Filters (Flexbox) -->
+        <div class="portfolio-filters">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="frontend">Frontend</button>
+          <button class="filter-btn" data-filter="design">UI/UX Design</button>
+          <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+        </div>
+        <!-- Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Card 1 -->
+          <article class="project-card" data-category="frontend">
+            <div class="project-img-wrapper">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'><rect width='100%' height='100%' fill='%23120e25'/><circle cx='400' cy='250' r='100' fill='none' stroke='%238b5cf6' stroke-width='4' stroke-dasharray='10,10'/><path d='M300 250 H 500 M400 150 V 350' stroke='%23ec4899' stroke-width='4'/></svg>" alt="Aether OS Interface Mockup">
+              <div class="project-card-overlay">
+                <span class="overlay-title" style="font-weight: 700; color: #fff;">Aether OS</span>
+                <a href="#" class="overlay-link" aria-label="Open Aether OS details">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">HTML5/CSS3</span>
+                <span class="project-tag">Vanilla JS</span>
+                <span class="project-tag">Frontend</span>
+              </div>
+              <h3>Aether OS</h3>
+              <p>A web-based pseudo-OS workspace featuring glassmorphic components, draggable modules, custom themes, and full responsive grid scaling.</p>
+              <div class="project-footer-links">
+                <a href="#" class="project-link" aria-label="View Aether OS on GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+                <a href="#" class="project-link">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <!-- Card 2 -->
+          <article class="project-card" data-category="fullstack">
+            <div class="project-img-wrapper">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'><rect width='100%' height='100%' fill='%23120e25'/><path d='M100 400 L300 200 L500 300 L700 100' stroke='%2306b6d4' stroke-width='4' fill='none'/><circle cx='700' cy='100' r='10' fill='%23ec4899'/></svg>" alt="Nova Dashboard Layout Mockup">
+              <div class="project-card-overlay">
+                <span class="overlay-title" style="font-weight: 700; color: #fff;">Nova Dashboard</span>
+                <a href="#" class="overlay-link" aria-label="Open Nova Dashboard details">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">CSS Grid</span>
+                <span class="project-tag">Node.js</span>
+                <span class="project-tag">Fullstack</span>
+              </div>
+              <h3>Nova Commerce</h3>
+              <p>A headless, reactive dashboard integrating real-time API charting. Employs asymmetric grids to render metrics cards and tables dynamically.</p>
+              <div class="project-footer-links">
+                <a href="#" class="project-link" aria-label="View Nova Commerce on GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+                <a href="#" class="project-link">Live Demo</a>
+              </div>
+            </div>
+          </article>
+          <!-- Card 3 -->
+          <article class="project-card" data-category="design">
+            <div class="project-img-wrapper">
+              <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='800' height='500' viewBox='0 0 800 500'><rect width='100%' height='100%' fill='%23120e25'/><rect x='250' y='150' width='300' height='200' rx='20' fill='none' stroke='%238b5cf6' stroke-width='4'/><path d='M250 200 H 550 M350 150 V 350' stroke='%23ec4899' stroke-dasharray='5,5'/></svg>" alt="Aura Playground Mockup">
+              <div class="project-card-overlay">
+                <span class="overlay-title" style="font-weight: 700; color: #fff;">Aura Playground</span>
+                <a href="#" class="overlay-link" aria-label="Open Aura Playground details">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-tags">
+                <span class="project-tag">Figma</span>
+                <span class="project-tag">Design Tokens</span>
+                <span class="project-tag">UI/UX</span>
+              </div>
+              <h3>Aura UI Playground</h3>
+              <p>A web design token architecture dashboard. Allows designers to configure, scale, and copy advanced utility variables in real time.</p>
+              <div class="project-footer-links">
+                <a href="#" class="project-link" aria-label="View Aura UI on GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                  GitHub
+                </a>
+                <a href="#" class="project-link">Case Study</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <div class="section-title">
+          <h2>Work Experience</h2>
+          <p>A chronological timeline of my professional journey in web engineering.</p>
+        </div>
+        <!-- Timeline (Grid & Flex) -->
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <span class="timeline-date">2024 - Present</span>
+              <h3>Lead Frontend Architect</h3>
+              <span class="timeline-company">PixelCraft Studios</span>
+              <p>Directing layout architectures and rendering systems for a lineup of creative client applications. Pioneered transitions from CSS frameworks to performant native Grid systems, achieving a 35% speedup in render times.</p>
+            </article>
+          </div>
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <span class="timeline-date">2022 - 2024</span>
+              <h3>Senior Interactive Developer</h3>
+              <span class="timeline-company">Apex Digital</span>
+              <p>Designed and built highly animated and interactive visual portals. Specialized in implementing complex mobile-first layouts, SVG rendering logic, and custom theme switches using vanilla JS interfaces.</p>
+            </article>
+          </div>
+          <!-- Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <span class="timeline-date">2020 - 2022</span>
+              <h3>UI/UX Developer</h3>
+              <span class="timeline-company">WebFlow Media</span>
+              <p>Collaborated closely with design leads to implement pixel-perfect, responsive components. Focused on CSS animation systems, cross-device debugging, and accessibility standards compliance.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-title">
+          <h2>Get In Touch</h2>
+          <p>Have an interesting project or role? Let's start a conversation.</p>
+        </div>
+        <div class="contact-grid">
+          <!-- Contact Info & Socials -->
+          <div class="contact-info">
+            <div>
+              <h3>Let's collaborate</h3>
+              <p>Feel free to reach out if you're looking for a developer who can bridge the gap between design and clean, responsive code. I'm always open to discussing new options, design systems, or frontend architectures.</p>
+            </div>
+            <div class="contact-methods">
+              <div class="contact-method-item">
+                <div class="contact-method-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </div>
+                <div class="contact-method-text">
+                  <span>Email</span>
+                  <a href="mailto:hello@alexrivers.dev">hello@alexrivers.dev</a>
+                </div>
+              </div>
+              <div class="contact-method-item">
+                <div class="contact-method-icon" aria-hidden="true">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div class="contact-method-text">
+                  <span>Location</span>
+                  <p>San Francisco, California</p>
+                </div>
+              </div>
+            </div>
+            <!-- Social Links (Flexbox) -->
+            <div class="social-links-wrapper">
+              <h4 style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: var(--text-muted); margin-bottom: var(--spacing-sm);">Connect elsewhere</h4>
+              <div class="social-links">
+                <a href="#" class="social-btn" aria-label="GitHub Profile">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="LinkedIn Profile">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect width="4" height="12" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="Twitter Profile">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path></svg>
+                </a>
+                <a href="#" class="social-btn" aria-label="Dribbble Profile">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.49-11.05 1-11.6 8.56"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- Contact Form (Floating Labels) -->
+          <div class="contact-form-card">
+            <form class="contact-form" id="contact-form" action="#" method="POST">
+              <div class="form-group">
+                <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                <label for="name" class="form-label">Full Name</label>
+              </div>
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                <label for="email" class="form-label">Email Address</label>
+              </div>
+              <div class="form-group">
+                <input type="text" id="subject" name="subject" class="form-input" placeholder=" " required>
+                <label for="subject" class="form-label">Subject</label>
+              </div>
+              <div class="form-group">
+                <textarea id="message" name="message" class="form-input form-textarea" placeholder=" " required></textarea>
+                <label for="message" class="form-label">Your Message</label>
+              </div>
+              <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="logo footer-logo">
+        Alex.Rivers<span></span>
+      </div>
+      
+      <ul class="footer-nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-copy">
+        &copy; <span id="current-year">2026</span> Alex Rivers. All rights reserved.
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
